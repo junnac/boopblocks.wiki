@@ -4,4 +4,4 @@
 * `Web Audio API` to create audio visualization and apply spatial effects.
 * `D3.js` to convert audio data to a `three.js` path.
 * `Music-tempo.js` to track the beat and determine the tempo (BPM) of a song. It uses the algorithm "Beatroot" by Simon Dixon.
-* `Webpack` to bundle javascript files.
+* `Webpack` to bundle `JavaScript` files.
