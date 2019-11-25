@@ -1,4 +1,4 @@
-### This project will be implemented with the following technologies:
+### This project was created with the following technologies:
 * `JavaScript` for render and user interaction logic
 * `Three.js` to animate 3D computer graphics in a web browser (Three.js uses WebGL).
 * `Web Audio API` to create audio visualization and apply spatial effects.
