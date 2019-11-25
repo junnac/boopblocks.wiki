@@ -1,32 +1,13 @@
-Brewer is an Eater clone containing guides, articles, and videos about breweries in the top craft beer cities around the world.
+Wood that Sings is a browser instrument built with Three.js and Web Audio API. Its sounds are inspired by the warm rosewood sound of a concert marimba.
 
-### 1. Hosting on Heroku (11/4/2019, 0.5 day)
+### 1. Hosting on Heroku
 
-### 2. New account creation, login, and guest/demo login (11/4/2019, 1.5 days)
-* Users can sign up, sign in, log out
-* Users can use a demo login to try the site
-* Users can't use certain features without logging in (favorite breweries)
+### 2. User can make sounds via clicking or keyboard interaction.
 
-### 3. Brewery Component (11/6/2019, 2 days)
-* Display business profile
-  * Logo
-  * Address
-  * Website
-  * Description
+### 3. Interactive visualization of audio created via user interaction (3D visualization of sound waves from marimba keys)
 
-### 4. Guides (guides and maps) (11/8/2019, 2 days)
-* Logged in users can view a list of brewery guides on the home page
-* Logged in users can view and create guides
+### 4. Fun facts about the piece/composer being visualized
 
-### 5. Search / filters (11/10/2019, 2 days)
-* Search for breweries and guides
-* Filter breweries and guides based on location
+### 5. Fun facts about the piece/composer being visualized
 
-### 6. Favorites (11/12/2019, 2 days)
-* Logged in users can favorite breweries
-* Favorited breweries can be accessed on the user's profile page with a 'Favorited' filter
-
-### 7. Production README (11/14/2019, 0.5 day)
-
-### 8. Bonus: Comments
-* Users can create and delete comments on guide pages
+### 6. Production README
