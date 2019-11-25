@@ -10,4 +10,4 @@ There will be four scripts involved in this project:
 
 * `Synth.js` will be the entry file that handles the rendering of elements to the DOM.
 * `Soundwave.js` will house the constructor and update functions for the 3D Soundwave objects. Each object will contain a shape (circle, hexagon, or pentagon), render origin, and render direction.
-* `Keyboard.js` will will handle the logic for user interaction updating the necessary `soundwave.js` elements for render.
+* `Keyboard.js` will will handle the logic for user interaction updating the necessary Soundwave objects for render.
