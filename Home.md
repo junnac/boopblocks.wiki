@@ -5,5 +5,5 @@ Welcome to the Wood that Sings wiki!
 
 * <a href="https://github.com/junnac/woodthatsings/wiki/MVP-List">MVP</a>
 * <a href="https://github.com/junnac/woodthatsings/wiki/technologies">Technologies, Libraries, APIs</a>
-* <a href="https://github.com/junnac/woodthatsings/wiki/Wireframes>Wireframes</a>
-* <a href="https://github.com/junnac/Brewer/wiki/Timeline">Timeline</a>
+* <a href="https://github.com/junnac/woodthatsings/wiki/Wireframes">Wireframes</a>
+* <a href="https://github.com/junnac/woodthatsings/wiki/Timeline">Timeline</a>
