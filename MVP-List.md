@@ -1,4 +1,4 @@
-Wood that Sings is a browser instrument built with Three.js and Web Audio API. Its sounds are inspired by the warm rosewood sound of a concert marimba.
+BoopBlocks is an educational browser instrument built with D3.js and Web Audio API. The application was inspired by the overlapping percussive sounds of hemiolas and polyrhythms.
 
 1. Hosting on Heroku
 2. User can make sounds via clicking or keyboard interaction.
