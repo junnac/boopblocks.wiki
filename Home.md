@@ -1,5 +1,5 @@
 # BoopBlocks Design Documents
-Welcome to the Wood that Sings wiki!
+Welcome to the BoopBlocks wiki!
 
 <a href="#">BoopBlocks Live</a>
 
