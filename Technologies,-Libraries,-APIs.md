@@ -2,8 +2,6 @@
 * `JavaScript` for render and user interaction logic
 * `D3.js` to animate computer graphics in a web browser.
 * `Web Audio API` to create audio visualization and apply spatial effects.
-* `Music-tempo.js` to track the beat and determine the tempo (BPM) of a song. It uses the algorithm "Beatroot" by Simon Dixon.
-* `Webpack` to bundle `JavaScript` files.
 
 There will be four scripts involved in this project:
 
